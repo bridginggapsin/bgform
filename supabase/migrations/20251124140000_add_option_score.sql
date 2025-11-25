@@ -1,0 +1,2 @@
+ALTER TABLE public.question_options
+ADD COLUMN IF NOT EXISTS option_score INTEGER NOT NULL DEFAULT 0;
