@@ -12,8 +12,7 @@ dist
 dist-ssr
 *.local
 
-# Env files (set these in Vercel env vars; keep a local .env for dev)
-.env
+# Local env overrides (the committed .env holds public VITE_ build config)
 .env.local
 .env.*.local
 
