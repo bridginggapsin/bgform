@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Env files (set these in Vercel env vars; keep a local .env for dev)
+.env
+.env.local
+.env.*.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
